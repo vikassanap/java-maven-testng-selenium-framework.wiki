@@ -1,0 +1,55 @@
+## Welcome to the java-maven-testng-selenium-framework wiki!
+
+### Sessions
+No |Topic| Sub Topics | References| Comment | Date
+| :---: | :---: | :--- | :---: |:---: | :---:
+1 |Java|What is Spring Boot?|||21-Sept-22
+2 ||Setup Spring Boot project with Maven|||21-Sept-22
+3 ||Spring Boot project structure|||21-Sept-22
+4 ||Create an empty project repository|||21-Sept-22
+5 ||.gitignore, README.md files|||21-Sept-22
+6 ||Learn basic Spring annotations like @Value, @Component, @Autowired, etc|||22-Sept-22
+7 ||Learn Lombok basics|||22-Sept-22
+8 |Selenium|How to download a web driver?|||22-Sept-22
+9 ||Selenium with Chrome and Firefox|||22-Sept-22
+10 ||Selenium driver interface methods|||22-Sept-22
+11 ||Selenium navigation interface methods|||22-Sept-22
+12 ||Selenium webelement interface methods|||22-Sept-22
+13 ||Locators|||23-Sept-22
+14 ||Xpaths: Relative and absolute|||23-Sept-22
+15 ||Css Selector|||23-Sept-22
+16 ||Find element and Find Elements|||23-Sept-22
+17 ||How to handle checkboxes, radio, and dropdowns?|||24-Sept-22
+18 ||How to handle tables?|||24-Sept-22
+19 ||Waits|||25-Sept-22
+20 ||Handle Windows, Popups, alerts, iframes|||25-Sept-22
+21 ||Java script executor|||25-Sept-22
+22 ||Actions class|||25-Sept-22
+23 ||How to upload a file?|||25-Sept-22
+24 ||Download a file|||25-Sept-22
+25 ||Headless execution|||25-Sept-22
+26 ||Selenium Helpers|||25-Sept-22
+27 ||Page object model|||25-Sept-22
+28 ||Selenium listeners|||25-Sept-22
+29 |TestNG|How to install ?|||26-Sept-22
+30 ||TestNG preconditions, postconditions|||26-Sept-22
+31 ||@Test, @DataProvider, @DataProvider with file annotations|||26-Sept-22
+32 ||Assertions: Soft and Hard|||26-Sept-22
+33 ||Reporting|||26-Sept-22
+34 ||Groups, Dependency, Priority|||27-Sept-22
+35 ||testng.xml|||27-Sept-22
+36 ||Parallel execution for API and UI|||27-Sept-22
+37 ||Retry on failure|||27-Sept-22
+38 ||Selenium grid|||28-Sept-22
+39 ||Capture screenshot|||29-Sept-22
+40 ||TestNG Listeners|||29-Sept-22
+41 |Final|Complete Framework|||30-Sept-22
+
+
+
+
+
+
+
+
+
