@@ -1,17 +1,17 @@
 ## Welcome to the java-maven-testng-selenium-framework wiki!
 
 ### Sessions
-No |Topic| Sub Topics | References| Comment | Date
+No |Topic| Sub Topics | References| Status| Date
 | :---: | :---: | :--- | :---: |:---: | :---:
-1 |Java|What is Spring Boot?|||21-Sept-22
-2 ||Setup Spring Boot project with Maven|||21-Sept-22
-3 ||Spring Boot project structure|||21-Sept-22
-4 ||Create an empty project repository|||21-Sept-22
-5 ||.gitignore, README.md files|||21-Sept-22
-6 ||Learn basic Spring annotations like @Value, @Component, @Autowired, etc|||22-Sept-22
-7 ||Learn Lombok basics|||22-Sept-22
-8 |Selenium|How to download a web driver?|||22-Sept-22
-9 ||Selenium with Chrome and Firefox|||22-Sept-22
+1 |Java|What is Spring Boot?||Done|21-Sept-22
+2 ||Setup Spring Boot project with Maven||Done|21-Sept-22
+3 ||Spring Boot project structure||Done|21-Sept-22
+4 ||Create an empty project repository||Done|21-Sept-22
+5 ||.gitignore, README.md files||Done|21-Sept-22
+6 ||Learn basic Spring annotations like @Value, @Component, @Autowired, etc||Done|22-Sept-22
+7 ||Learn Lombok basics||Done|22-Sept-22
+8 |Selenium|How to download a web driver?||Done|22-Sept-22
+9 ||Selenium with Chrome and Firefox||Done|22-Sept-22
 10 ||Selenium driver interface methods|||22-Sept-22
 11 ||Selenium navigation interface methods|||22-Sept-22
 12 ||Selenium webelement interface methods|||22-Sept-22
@@ -31,7 +31,7 @@ No |Topic| Sub Topics | References| Comment | Date
 26 ||Selenium Helpers|||25-Sept-22
 27 ||Page object model|||25-Sept-22
 28 ||Selenium listeners|||25-Sept-22
-29 |TestNG|How to install ?|||26-Sept-22
+29 |TestNG|How to install ?||Done|26-Sept-22
 30 ||TestNG preconditions, postconditions|||26-Sept-22
 31 ||@Test, @DataProvider, @DataProvider with file annotations|||26-Sept-22
 32 ||Assertions: Soft and Hard|||26-Sept-22
