@@ -32,12 +32,12 @@ No |Topic| Sub Topics | References| Status| Date
 27 ||Page object model|||25-Sept-22
 28 ||Selenium listeners|||25-Sept-22
 29 |TestNG|How to install ?||Done|26-Sept-22
-30 ||TestNG preconditions, postconditions|||26-Sept-22
-31 ||@Test, @DataProvider, @DataProvider with file annotations|||26-Sept-22
-32 ||Assertions: Soft and Hard|||26-Sept-22
-33 ||Reporting|||26-Sept-22
-34 ||Groups, Dependency, Priority|||27-Sept-22
-35 ||testng.xml|||27-Sept-22
+30 ||TestNG preconditions, postconditions||Done|26-Sept-22
+31 ||@Test, @DataProvider, @DataProvider with file annotations||Done|26-Sept-22
+32 ||Assertions: Soft and Hard||ToDo|26-Sept-22
+33 ||Reporting||ToDo|26-Sept-22
+34 ||Groups, Dependency, Priority||ToDo|27-Sept-22
+35 ||testng.xml||Done|27-Sept-22
 36 ||Parallel execution for API and UI|||27-Sept-22
 37 ||Retry on failure|||27-Sept-22
 38 ||Selenium grid|||28-Sept-22
