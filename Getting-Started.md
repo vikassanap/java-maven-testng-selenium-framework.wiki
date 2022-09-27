@@ -41,7 +41,7 @@ No |Topic| Sub Topics | References| Status| Date
 36 ||Parallel execution for API and UI||Done|27-Sept-22
 37 ||Retry on failure||Done|27-Sept-22
 38 ||Selenium grid|||28-Sept-22
-39 ||Capture screenshot|||29-Sept-22
+39 ||Capture screenshot||ToDo|29-Sept-22
 40 ||TestNG Listeners||Done|29-Sept-22
 41 |Final|Complete Framework|||30-Sept-22
 
