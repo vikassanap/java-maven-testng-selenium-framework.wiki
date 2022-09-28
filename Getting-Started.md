@@ -30,7 +30,7 @@ No |Topic| Sub Topics | References| Status| Date
 25 ||Headless execution|||25-Sept-22
 26 ||Selenium Helpers|||25-Sept-22
 27 ||Page object model|||25-Sept-22
-28 ||Selenium listeners||ToDo|25-Sept-22
+28 ||Selenium listeners||Done|25-Sept-22
 29 |TestNG|How to install ?||Done|26-Sept-22
 30 ||TestNG preconditions, postconditions||Done|26-Sept-22
 31 ||@Test, @DataProvider, @DataProvider with file annotations||Done|26-Sept-22
@@ -41,7 +41,7 @@ No |Topic| Sub Topics | References| Status| Date
 36 ||Parallel execution for API and UI||Done|27-Sept-22
 37 ||Retry on failure||Done|27-Sept-22
 38 ||Selenium grid|||28-Sept-22
-39 ||Capture screenshot||ToDo|29-Sept-22
+39 ||Capture screenshot||Done|29-Sept-22
 40 ||TestNG Listeners||Done|29-Sept-22
 41 |Final|Complete Framework|||30-Sept-22
 
