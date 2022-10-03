@@ -12,9 +12,9 @@ No |Topic| Sub Topics | References| Status| Date
 7 ||Learn Lombok basics||Done|22-Sept-22
 8 |Selenium|How to download a web driver?||Done|22-Sept-22
 9 ||Selenium with Chrome and Firefox||Done|22-Sept-22
-10 ||Selenium driver interface methods|||22-Sept-22
-11 ||Selenium navigation interface methods|||22-Sept-22
-12 ||Selenium webelement interface methods|||22-Sept-22
+10 ||Selenium driver interface methods||Done|22-Sept-22
+11 ||Selenium navigation interface methods||Done|22-Sept-22
+12 ||Selenium webelement interface methods||Done|22-Sept-22
 13 ||Locators||Done|23-Sept-22
 14 ||Xpaths: Relative and absolute||Done|23-Sept-22
 15 ||Css Selector||Done|23-Sept-22
@@ -23,11 +23,11 @@ No |Topic| Sub Topics | References| Status| Date
 18 ||How to handle tables?||Done|24-Sept-22
 19 ||Waits|||25-Sept-22
 20 ||Handle Windows, Popups, alerts, iframes||Done|25-Sept-22
-21 ||Java script executor|||25-Sept-22
+21 ||Java script executor||Done|25-Sept-22
 22 ||Actions class||Done|25-Sept-22
 23 ||How to upload a file?||Done|25-Sept-22
 24 ||Download a file||Done|25-Sept-22
-25 ||Headless execution|||25-Sept-22
+25 ||Headless execution||Done|25-Sept-22
 26 ||Selenium Helpers||Done|25-Sept-22
 27 ||Page object model||Done|25-Sept-22
 28 ||Selenium listeners||Done|25-Sept-22
