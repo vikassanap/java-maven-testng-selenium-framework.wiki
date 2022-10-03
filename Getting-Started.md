@@ -44,6 +44,7 @@ No |Topic| Sub Topics | References| Status| Date
 39 ||Capture screenshot||Done|29-Sept-22
 40 ||TestNG Listeners||Done|29-Sept-22
 41 |Final|Complete Framework|||30-Sept-22
+41 |Selenium|Exceptions|||30-Sept-22
 
 
 
