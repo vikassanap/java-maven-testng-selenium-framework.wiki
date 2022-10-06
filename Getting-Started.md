@@ -21,7 +21,7 @@ No |Topic| Sub Topics | References| Status| Date
 16 ||Find element and Find Elements||Done|23-Sept-22
 17 ||How to handle checkboxes, radio, and dropdowns?||Done|24-Sept-22
 18 ||How to handle tables?||Done|24-Sept-22
-19 ||Waits|||25-Sept-22
+19 ||Waits||Done|25-Sept-22
 20 ||Handle Windows, Popups, alerts, iframes||Done|25-Sept-22
 21 ||Java script executor||Done|25-Sept-22
 22 ||Actions class||Done|25-Sept-22
